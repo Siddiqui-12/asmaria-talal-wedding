@@ -1,0 +1,104 @@
+:root {
+  /* Palette: Warm Ivory, Champagne, Soft Beige, Muted Gold & Warm Espresso Brown */
+  --ivory: #fcf8ef;
+  --ivory-deep: #f6efe1;
+  --champagne: #eee2cc;
+  --champagne-soft: #f5ecdc;
+  --beige: #e3d2b6;
+  --beige-border: rgba(178, 140, 72, 0.28);
+  --muted-gold: #b28c48;
+  --gold-light: #d6b87b;
+  --gold-pale: rgba(178, 140, 72, 0.11);
+  --gold-dark: #85652a;
+
+  /* Warm Espresso Brown Ink */
+  --ink: #332419;
+  --ink-soft: #5c4838;
+  --ink-muted: #7d6856;
+  --ink-subtle: #9c8673;
+
+  /* Surfaces & Shadows */
+  --card-bg: rgba(255, 253, 248, 0.9);
+  --card-bg-solid: #fffdf8;
+  --shadow-card:
+    0 22px 50px -24px rgba(51, 36, 25, 0.2),
+    0 2px 10px -2px rgba(51, 36, 25, 0.06);
+  --shadow-soft: 0 12px 32px -16px rgba(51, 36, 25, 0.14);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+  --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic: 'Amiri', 'Times New Roman', serif;
+  --font-urdu: 'Noto Nastaliq Urdu', 'Amiri', serif;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-arch: 210px 210px 22px 22px;
+
+  color-scheme: light;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background-color: var(--ivory);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: var(--ivory);
+  color: var(--ink);
+  overflow-x: hidden;
+  /* Subtle warm champagne ambient glow + fine cotton paper grain texture */
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper)' opacity='0.032'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 18% 12%, rgba(214, 184, 123, 0.14), transparent 44%),
+    radial-gradient(circle at 84% 30%, rgba(227, 210, 182, 0.28), transparent 46%),
+    radial-gradient(circle at 50% 82%, rgba(214, 184, 123, 0.1), transparent 52%);
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background-color: rgba(178, 140, 72, 0.22);
+  color: var(--ink);
+}
