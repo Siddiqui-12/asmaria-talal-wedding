@@ -1,11 +1,10 @@
 import { useEffect, useState } from 'react';
-import { BookOpen, CalendarDays, Heart, Home, Users } from 'lucide-react';
+import { BookOpen, CalendarDays, Home, Users } from 'lucide-react';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Home', icon: Home },
   { id: 'blessing', label: 'Blessing', icon: BookOpen },
   { id: 'events', label: 'Events', icon: CalendarDays },
-  { id: 'rsvp', label: 'RSVP', icon: Heart },
   { id: 'family', label: 'Family', icon: Users },
 ];
 
